@@ -1,5 +1,642 @@
 [
  {
+  "id": 24443,
+  "title": "본·재선거 모두 낙선… 2027학년도 총학생회, 비상대책위원회 체제로",
+  "published": "2026-12-09T20:59:00+09:00",
+  "category": "TOP/준TOP",
+  "bylines": [
+   "김태린 기자",
+   "조아훈 기자"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24443_28708_5723.jpg",
+  "sectionCode": "S1N1",
+  "subSectionCode": "S2N9",
+  "sectionName": "보도",
+  "subSectionName": "TOP/준TOP",
+  "edition": "ko"
+ },
+ {
+  "id": 24442,
+  "title": "교내 사이트에서 개인정보 약 2만 5천 건 유출",
+  "published": "2026-12-09T20:55:00+09:00",
+  "category": "TOP/준TOP",
+  "bylines": [
+   "김수진 기자"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24442_28707_5529.jpg",
+  "sectionCode": "S1N1",
+  "subSectionCode": "S2N9",
+  "sectionName": "보도",
+  "subSectionName": "TOP/준TOP",
+  "edition": "ko"
+ },
+ {
+  "id": 24441,
+  "title": "제480호 단신보도",
+  "published": "2026-12-09T20:54:00+09:00",
+  "category": "단신보도",
+  "bylines": [
+   "times"
+  ],
+  "photo": null,
+  "sectionCode": "S1N1",
+  "subSectionCode": "S2N34",
+  "sectionName": "보도",
+  "subSectionName": "단신보도",
+  "edition": "ko"
+ },
+ {
+  "id": 24440,
+  "title": "우리대학 QS 아시아 대학 평가 ‘교육여건 최우수 대학’ 선정",
+  "published": "2026-12-09T20:51:00+09:00",
+  "category": "중형보도",
+  "bylines": [
+   "김태린 기자"
+  ],
+  "photo": null,
+  "sectionCode": "S1N1",
+  "subSectionCode": "S2N11",
+  "sectionName": "보도",
+  "subSectionName": "중형보도",
+  "edition": "ko"
+ },
+ {
+  "id": 24439,
+  "title": "비승인 외부 서비스 ‘GPAI’ PLMS 연동 논란, 기술·행정적 조치 중",
+  "published": "2026-12-09T20:50:00+09:00",
+  "category": "중형보도",
+  "bylines": [
+   "김수진 기자"
+  ],
+  "photo": null,
+  "sectionCode": "S1N1",
+  "subSectionCode": "S2N11",
+  "sectionName": "보도",
+  "subSectionName": "중형보도",
+  "edition": "ko"
+ },
+ {
+  "id": 24438,
+  "title": "거인의 어깨에서 더 넓은 세계로… 우리대학 개교 40주년 기념식 개최",
+  "published": "2026-12-09T20:48:00+09:00",
+  "category": "보도",
+  "bylines": [
+   "최진현 기자"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24438_28706_4753.jpg",
+  "sectionCode": "S1N1",
+  "subSectionCode": null,
+  "sectionName": "보도",
+  "subSectionName": null,
+  "edition": "ko"
+ },
+ {
+  "id": 24436,
+  "title": "남학부 생활관 7동 여사전환, 그 배경과 과정은?",
+  "published": "2026-12-09T20:41:00+09:00",
+  "category": "대학",
+  "bylines": [
+   "유영주 기자"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24436_28704_3951.jpg",
+  "sectionCode": "S1N26",
+  "subSectionCode": null,
+  "sectionName": "대학",
+  "subSectionName": null,
+  "edition": "ko"
+ },
+ {
+  "id": 24435,
+  "title": "7년 만에 우리대학서 열린 STadium, 우승기도 우리 품에",
+  "published": "2026-12-09T20:37:00+09:00",
+  "category": "대학",
+  "bylines": [
+   "김민하 기자",
+   "조아훈 기자"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24435_28700_328.jpg",
+  "sectionCode": "S1N26",
+  "subSectionCode": null,
+  "sectionName": "대학",
+  "subSectionName": null,
+  "edition": "ko"
+ },
+ {
+  "id": 24434,
+  "title": "제480호 형산만평",
+  "published": "2026-12-09T20:28:00+09:00",
+  "category": "형산만평",
+  "bylines": [
+   "times"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24434_28699_2745.jpg",
+  "sectionCode": "S1N27",
+  "subSectionCode": "S2N29",
+  "sectionName": "여론",
+  "subSectionName": "형산만평",
+  "edition": "ko"
+ },
+ {
+  "id": 24433,
+  "title": "2026년도 포항공대신문 홈커밍데이 개최",
+  "published": "2026-12-09T20:24:00+09:00",
+  "category": "대학",
+  "bylines": [
+   "times"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24433_28698_2411.jpg",
+  "sectionCode": "S1N26",
+  "subSectionCode": null,
+  "sectionName": "대학",
+  "subSectionName": null,
+  "edition": "ko"
+ },
+ {
+  "id": 24432,
+  "title": "성큼 다가온 AI에 흔들리는 평가, 앞으로 시험과 학업의 가치는?",
+  "published": "2026-12-09T20:21:00+09:00",
+  "category": "사회",
+  "bylines": [
+   "times"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24432_28697_2139.jpg",
+  "sectionCode": "S1N20",
+  "subSectionCode": null,
+  "sectionName": "사회",
+  "subSectionName": null,
+  "edition": "ko"
+ },
+ {
+  "id": 24431,
+  "title": "중간선거 끝난 미국, 이공계 앞에 놓인 변수는?",
+  "published": "2026-12-09T20:20:00+09:00",
+  "category": "사회",
+  "bylines": [
+   "한정우 기자",
+   "조아훈 기자"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24431_28696_208.jpg",
+  "sectionCode": "S1N20",
+  "subSectionCode": null,
+  "sectionName": "사회",
+  "subSectionName": null,
+  "edition": "ko"
+ },
+ {
+  "id": 24430,
+  "title": "바쁜데 지루하다, ‘과잉형 권태’의 시대",
+  "published": "2026-12-09T20:17:00+09:00",
+  "category": "문화",
+  "bylines": [
+   "최진현 기자",
+   "조준혁 기자"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24430_28695_1628.jpg",
+  "sectionCode": "S1N6",
+  "subSectionCode": null,
+  "sectionName": "문화",
+  "subSectionName": null,
+  "edition": "ko"
+ },
+ {
+  "id": 24429,
+  "title": "피 한 방울로 암 조기 진단 시대 열리나… MCED 기술이 가져올 미래",
+  "published": "2026-12-09T20:13:00+09:00",
+  "category": "과학",
+  "bylines": [
+   "김범준 기자",
+   "조준혁 기자"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24429_28694_138.jpg",
+  "sectionCode": "S1N31",
+  "subSectionCode": null,
+  "sectionName": "과학",
+  "subSectionName": null,
+  "edition": "ko"
+ },
+ {
+  "id": 24428,
+  "title": "40년 전, 포항에서 아무도 걷지 않은 길을 걷다… 우리대학 1기 박재홍 동문",
+  "published": "2026-12-09T20:09:00+09:00",
+  "category": "인터뷰",
+  "bylines": [
+   "김태린 기자",
+   "김범준 기자"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24428_28693_1114.jpg",
+  "sectionCode": "S1N22",
+  "subSectionCode": null,
+  "sectionName": "인터뷰",
+  "subSectionName": null,
+  "edition": "ko"
+ },
+ {
+  "id": 24427,
+  "title": "첫 기수의 도전, 모교의 동문 교수가 되다… 우리대학 1기 김병인 교수",
+  "published": "2026-12-09T20:07:00+09:00",
+  "category": "인터뷰",
+  "bylines": [
+   "김태린 기자",
+   "김범준 기자"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24427_28692_535.jpg",
+  "sectionCode": "S1N22",
+  "subSectionCode": null,
+  "sectionName": "인터뷰",
+  "subSectionName": null,
+  "edition": "ko"
+ },
+ {
+  "id": 24426,
+  "title": "노이즈가 바꾸는 방정식의 세계, 확률 편미분 방정식",
+  "published": "2026-12-09T20:03:00+09:00",
+  "category": "학술",
+  "bylines": [
+   "김건우 / 수학 부교수"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24426_28688_010.jpg",
+  "sectionCode": "S1N5",
+  "subSectionCode": null,
+  "sectionName": "학술",
+  "subSectionName": null,
+  "edition": "ko"
+ },
+ {
+  "id": 24425,
+  "title": "대자연 속으로",
+  "published": "2026-12-09T19:58:00+09:00",
+  "category": "노벨동산",
+  "bylines": [
+   "이원열 / 컴공 조교수"
+  ],
+  "photo": null,
+  "sectionCode": "S1N27",
+  "subSectionCode": "S2N24",
+  "sectionName": "여론",
+  "subSectionName": "노벨동산",
+  "edition": "ko"
+ },
+ {
+  "id": 24424,
+  "title": "986원",
+  "published": "2026-12-09T19:57:00+09:00",
+  "category": "지곡골목소리",
+  "bylines": [
+   "신지용 / 컴공 24"
+  ],
+  "photo": null,
+  "sectionCode": "S1N27",
+  "subSectionCode": "S2N26",
+  "sectionName": "여론",
+  "subSectionName": "지곡골목소리",
+  "edition": "ko"
+ },
+ {
+  "id": 24423,
+  "title": "동해 끝에서 묵묵히 자리를 지키는 섬, 독도",
+  "published": "2026-12-09T19:55:00+09:00",
+  "category": "현장포착",
+  "bylines": [
+   "조준혁 기자"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24423_28686_558.jpg",
+  "sectionCode": "S1N1",
+  "subSectionCode": "S2N38",
+  "sectionName": "보도",
+  "subSectionName": "현장포착",
+  "edition": "ko"
+ },
+ {
+  "id": 24422,
+  "title": "제479호 ‘총장과 함께 살펴본 오아시스, 개편 이후의 변화는’을 읽고",
+  "published": "2026-12-09T19:54:00+09:00",
+  "category": "독자리뷰",
+  "bylines": [
+   "박준영 / 신소재 25"
+  ],
+  "photo": null,
+  "sectionCode": "S1N27",
+  "subSectionCode": "S2N27",
+  "sectionName": "여론",
+  "subSectionName": "독자리뷰",
+  "edition": "ko"
+ },
+ {
+  "id": 24421,
+  "title": "행복을 완성한다는 것",
+  "published": "2026-12-09T19:53:00+09:00",
+  "category": "포스테키안의픽",
+  "bylines": [
+   "박단아 기자"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24421_28685_5321.jpg",
+  "sectionCode": "S1N32",
+  "subSectionCode": "S2N41",
+  "sectionName": "기자의시선",
+  "subSectionName": "포스테키안의픽",
+  "edition": "ko"
+ },
+ {
+  "id": 24420,
+  "title": "AI 시대를 맞이하며: 진심이 가진 힘",
+  "published": "2026-12-09T19:52:00+09:00",
+  "category": "78오름돌",
+  "bylines": [
+   "조유현 기자"
+  ],
+  "photo": null,
+  "sectionCode": "S1N32",
+  "subSectionCode": "S2N39",
+  "sectionName": "기자의시선",
+  "subSectionName": "78오름돌",
+  "edition": "ko"
+ },
+ {
+  "id": 24419,
+  "title": "박태준학술정보관의 문제점",
+  "published": "2026-12-09T19:51:00+09:00",
+  "category": "78내림돌",
+  "bylines": [
+   "최진현 기자"
+  ],
+  "photo": null,
+  "sectionCode": "S1N32",
+  "subSectionCode": "S2N40",
+  "sectionName": "기자의시선",
+  "subSectionName": "78내림돌",
+  "edition": "ko"
+ },
+ {
+  "id": 24418,
+  "title": "투표율 30%대에 갇힌 학생사회, 무너진 자치를 직접 지켜야 할 때",
+  "published": "2026-12-09T19:50:00+09:00",
+  "category": "사설",
+  "bylines": [
+   "times"
+  ],
+  "photo": null,
+  "sectionCode": "S1N27",
+  "subSectionCode": "S2N23",
+  "sectionName": "여론",
+  "subSectionName": "사설",
+  "edition": "ko"
+ },
+ {
+  "id": 24417,
+  "title": "Sole POSTECH Student Union Candidate Fails in Election",
+  "published": "2026-12-09T19:45:00+09:00",
+  "category": "Headlines",
+  "bylines": [
+   "Reporter Seo Ji-woo"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24417_28684_4457.jpg",
+  "sectionCode": "S1N28",
+  "subSectionCode": null,
+  "sectionName": "Headlines",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24416,
+  "title": "POSTECH Extends Winning Streak at 2026 STadium Following KAIST-POSTECH Science War Victory",
+  "published": "2026-12-09T19:43:00+09:00",
+  "category": "Headlines",
+  "bylines": [
+   "Reporter Hong Seung-hye"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24416_28682_429.jpg",
+  "sectionCode": "S1N28",
+  "subSectionCode": null,
+  "sectionName": "Headlines",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24415,
+  "title": "Thinner Lenses, Brighter Images: Prof. Rho Advances Everyday AR Glasses",
+  "published": "2026-12-09T19:41:00+09:00",
+  "category": "News",
+  "bylines": [
+   "Reporter Hong Seung-hye"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24415_28681_4038.jpg",
+  "sectionCode": "S1N9",
+  "subSectionCode": null,
+  "sectionName": "News",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24413,
+  "title": "Foldable Phone Reflections: A New Way to Protect Screen Privacy",
+  "published": "2026-12-09T19:40:00+09:00",
+  "category": "News",
+  "bylines": [
+   "Reporter Hong Seung-hye"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24413_28680_3925.jpg",
+  "sectionCode": "S1N9",
+  "subSectionCode": null,
+  "sectionName": "News",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24412,
+  "title": "National Pension Service Rebalancing Delay Sparks Debate over Investment Strategy",
+  "published": "2026-12-09T19:37:00+09:00",
+  "category": "News",
+  "bylines": [
+   "Reporter Park Hyo-rin"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24412_28679_3710.jpg",
+  "sectionCode": "S1N9",
+  "subSectionCode": null,
+  "sectionName": "News",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24411,
+  "title": "Postechian’s Lab Note: Chemist Creating Impact to Benefit World",
+  "published": "2026-12-09T19:36:00+09:00",
+  "category": "News",
+  "bylines": [
+   "Sujin EOM (CHEM 24)"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24411_28678_3538.jpg",
+  "sectionCode": "S1N9",
+  "subSectionCode": null,
+  "sectionName": "News",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24410,
+  "title": "Dare To Be Different: POSTECH 40th Anniversary Ceremony",
+  "published": "2026-12-09T19:34:00+09:00",
+  "category": "Campus",
+  "bylines": [
+   "Reporter Sohn Ye-won"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24410_28677_3425.jpg",
+  "sectionCode": "S1N10",
+  "subSectionCode": null,
+  "sectionName": "Campus",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24409,
+  "title": "POSTECH Data Breach: Questions Beyond Password Changes",
+  "published": "2026-12-09T19:33:00+09:00",
+  "category": "Campus",
+  "bylines": [
+   "Reporter Kim Tae-hee"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24409_28676_3324.jpg",
+  "sectionCode": "S1N10",
+  "subSectionCode": null,
+  "sectionName": "Campus",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24408,
+  "title": "POSTECH: The Learning Experience Champion",
+  "published": "2026-12-09T19:32:00+09:00",
+  "category": "Campus",
+  "bylines": [
+   "Reporter Choi Ji-hun"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24408_28675_325.jpg",
+  "sectionCode": "S1N10",
+  "subSectionCode": null,
+  "sectionName": "Campus",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24407,
+  "title": "Connecting Space Through Advanced Technology and Engineering",
+  "published": "2026-12-09T19:30:00+09:00",
+  "category": "Opinion",
+  "bylines": [
+   "times"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24407_28673_289.jpg",
+  "sectionCode": "S1N13",
+  "subSectionCode": null,
+  "sectionName": "Opinion",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24406,
+  "title": "From Research to the Racetrack: MP, POSTECH’s Automotive Club",
+  "published": "2026-12-09T19:27:00+09:00",
+  "category": "Opinion",
+  "bylines": [
+   "times"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24406_28671_2619.jpg",
+  "sectionCode": "S1N13",
+  "subSectionCode": null,
+  "sectionName": "Opinion",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24405,
+  "title": "Beyond the Lecture: Building Connections with Industry Professionals",
+  "published": "2026-12-09T19:25:00+09:00",
+  "category": "Opinion",
+  "bylines": [
+   "times"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24405_28670_2517.jpg",
+  "sectionCode": "S1N13",
+  "subSectionCode": null,
+  "sectionName": "Opinion",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24404,
+  "title": "The Shockwave of the Blue Tsunami in the U.S. Midterm",
+  "published": "2026-12-09T19:24:00+09:00",
+  "category": "Feature",
+  "bylines": [
+   "Reporter Han Yeong-bin"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24404_28669_2421.jpg",
+  "sectionCode": "S1N14",
+  "subSectionCode": null,
+  "sectionName": "Feature",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24403,
+  "title": "Who Are We Really Evaluating? Students or AI?",
+  "published": "2026-12-09T19:23:00+09:00",
+  "category": "Feature",
+  "bylines": [
+   "Reporter Sohn Ye-won"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24403_28668_2139.jpg",
+  "sectionCode": "S1N14",
+  "subSectionCode": null,
+  "sectionName": "Feature",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24402,
+  "title": "The Era of Foldables: Everyday Friend or Niche Trend?",
+  "published": "2026-12-09T19:21:00+09:00",
+  "category": "Culture",
+  "bylines": [
+   "Reporter Choi Ji-hun"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24402_28667_2043.jpg",
+  "sectionCode": "S1N30",
+  "subSectionCode": null,
+  "sectionName": "Culture",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24401,
+  "title": "Unprecedented Decline in New Elementary School Students",
+  "published": "2026-12-09T19:18:00+09:00",
+  "category": "Culture",
+  "bylines": [
+   "Reporter Kim Tae-hee"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24401_28666_1826.jpg",
+  "sectionCode": "S1N30",
+  "subSectionCode": null,
+  "sectionName": "Culture",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
+  "id": 24400,
+  "title": "Postechian's Pick: Call of Duty: Modern Warfare 4",
+  "published": "2026-12-09T19:17:00+09:00",
+  "category": "Culture",
+  "bylines": [
+   "Reporter Han Yeong-bin"
+  ],
+  "photo": "https://times.postech.ac.kr/news/photo/202612/24400_28665_1626.jpg",
+  "sectionCode": "S1N30",
+  "subSectionCode": null,
+  "sectionName": "Culture",
+  "subSectionName": null,
+  "edition": "en"
+ },
+ {
   "id": 24395,
   "title": "학사일정 개편, 10년 만에 다시 ‘3월 개강’으로",
   "published": "2026-11-11T10:02:00+09:00",
